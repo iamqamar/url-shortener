@@ -15,10 +15,8 @@ class Links(LinksIn):
 
 
 class LinksOut(BaseModel):
-    original_url: AnyHttpUrl
+    id: int
     code: str
-
-
-links: list[Links] = []
-code_len = 6
-next_id = 101
+    original_url: AnyHttpUrl
+    created_at: datetime
+    clicks: int
